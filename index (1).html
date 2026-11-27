@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#103c43"><meta name="description" content="أداة مجانية لصياغة طلبات الذكاء الاصطناعي لتحضير دروس مدارس الأحد."><title>مساعد الخادم | AI في الخدمة</title>
+<style>
+:root{color-scheme:light;--bg:#f6f4ee;--paper:#fff;--ink:#17363b;--muted:#51676a;--line:#d8e2df;--accent:#146b65;--soft:#e8f3ef;--gold:#e9be71;--shadow:0 8px 28px #153c3b0b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.75;font-size:16px}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}button{cursor:pointer}a{color:inherit}header{background:#103c43;color:white;padding:24px max(18px,calc((100% - 1060px)/2)) 30px;position:relative;overflow:hidden}header:after{content:'✝';position:absolute;left:24px;top:-22px;font-size:165px;color:#ffffff0a;pointer-events:none}.brand{display:flex;align-items:center;gap:12px}.symbol{width:48px;height:48px;display:grid;place-items:center;border:1px solid #ffffff55;border-radius:14px;color:var(--gold);font-size:27px;flex:none}.eyebrow{font-size:12px;color:#c6e1dc}.brand b{font-size:15px}h1{font-size:clamp(28px,5vw,42px);line-height:1.35;margin:22px 0 8px;letter-spacing:-.6px}header p{margin:0;max-width:650px;color:#deeeeb;font-size:15px}.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.steps span{font-size:12px;border:1px solid #ffffff40;border-radius:30px;padding:4px 10px;color:#f1f5f3}main{max-width:1100px;margin:0 auto;padding:20px 16px 30px}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:19px;padding:20px;box-shadow:var(--shadow);min-width:0}.head{display:flex;align-items:center;gap:10px;margin-bottom:8px}.num{background:var(--soft);color:var(--accent);font-weight:bold;border-radius:10px;width:34px;height:34px;display:grid;place-items:center;flex:none}h2{font-size:21px;line-height:1.5;margin:0}h3{font-size:16px;margin:0 0 8px}.sub{color:var(--muted);font-size:13px;margin:0 0 16px}.fields{display:grid;gap:15px}.field{min-width:0}label,.fieldtitle{display:block;font-weight:bold;font-size:14px;margin:0 0 5px}.optional{font-weight:normal;color:var(--muted);font-size:12px}input,select,textarea{width:100%;border:1px solid #aebfbd;border-radius:10px;background:#fff;color:var(--ink);padding:10px 12px;min-height:46px;outline:none}textarea{resize:vertical;min-height:74px}input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b1dcd2;outline-offset:2px}input::placeholder,textarea::placeholder{color:#657876}select{padding-left:24px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{background:#fff;border:1px solid #b8ccc7;border-radius:30px;padding:6px 12px;color:var(--accent);font-size:13px;min-height:40px}.chip:hover{background:var(--soft)}.hint{color:var(--muted);font-size:12px;margin:5px 0 0}.taskgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.choice{position:relative;display:flex;align-items:center;gap:8px;min-height:55px;padding:10px;border:1px solid var(--line);border-radius:12px;background:white;font-weight:normal;font-size:13px;margin:0;cursor:pointer}.choice input{appearance:auto;width:17px;height:17px;min-height:0;flex:none;accent-color:var(--accent);margin:0}.choice:has(input:checked){border-color:var(--accent);background:var(--soft);color:#0d554f;font-weight:bold}.ico{font-size:18px}.methods{display:flex;flex-wrap:wrap;gap:7px}.method{position:relative;display:flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;font-weight:normal;margin:0;cursor:pointer}.method input{width:16px;height:16px;min-height:0;accent-color:var(--accent);margin:0}.method:has(input:checked){background:var(--soft);border-color:var(--accent)}details{border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;font-size:14px;font-weight:bold;color:var(--accent);padding:3px 0}details .fields{margin-top:14px}.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border-radius:11px;padding:11px 13px;min-height:49px;font-weight:bold;font-size:14px;display:inline-flex;justify-content:center;align-items:center;gap:7px;text-decoration:none;line-height:1.5;border:1px solid transparent;text-align:center}.primary{background:var(--accent);color:white}.primary:hover{background:#0f5753}.secondary{background:white;color:var(--accent);border-color:#8db8b0}.ghost{background:none;border-color:var(--line);color:var(--muted)}.full{width:100%}.preview{position:sticky;top:14px}.preview textarea{background:#f7faf8;min-height:330px;line-height:1.9;font-size:15px;resize:vertical;white-space:pre-wrap;padding:14px;border-color:var(--line)}.preview .actions>*{flex:1;min-width:125px}.status{min-height:27px;color:var(--accent);font-size:13px;margin:5px 0}.note{background:#fff8e9;border:1px solid #ebdbb6;border-radius:11px;padding:11px 12px;font-size:13px;color:#594722;margin-top:14px}.note b{display:block;margin-bottom:2px}.tips{margin-top:18px}.tipsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.tip{padding:12px;background:#f5f9f6;border:1px solid var(--line);border-radius:11px;font-size:13px}.tip p{margin:0 0 8px;color:var(--muted)}.tip button{font-size:12px;min-height:36px;padding:5px 10px}.smallbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px}.smallbar .hint{margin:0}.footer{text-align:center;color:var(--muted);font-size:12px;padding:23px 0 5px}.footer strong{color:var(--ink)}.mobilejump{display:none}.error{color:#a22b2b}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:760px){.layout{grid-template-columns:1fr}.preview{position:static}.panel{padding:16px}.tipsgrid{grid-template-columns:1fr}.mobilejump{display:inline-flex}.preview textarea{min-height:340px}main{padding-top:13px}header{padding:20px 16px 23px}.taskgrid{gap:7px}.choice{padding:8px;gap:5px}.two{gap:9px}}@media(max-width:350px){.taskgrid,.two{grid-template-columns:1fr}.preview .actions>*{min-width:100%}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#122124;--paper:#1b3034;--ink:#f0f5f2;--muted:#b0c4c1;--line:#3b5254;--accent:#8ed6c7;--soft:#254a48;--shadow:none}input,textarea,select,.chip,.choice,.secondary{background:#20363a;border-color:#59716f}.choice:has(input:checked),.method:has(input:checked){color:#c3f1e6}.primary{background:#9adaca;color:#113a36}.primary:hover{background:#b2e8db}.preview textarea,.tip{background:#20363a}.note{background:#3a3224;border-color:#6b5834;color:#f6deb0}input::placeholder,textarea::placeholder{color:#a2b4b2}.error{color:#ffb1a8}}
+
+.modebox{border:1px solid #b9d8d0;background:linear-gradient(135deg,#f1f8f5,#fff);border-radius:14px;padding:14px;display:grid;gap:12px}
+.modebox[hidden]{display:none!important}
+.modebox-title{display:flex;align-items:center;gap:8px;font-weight:bold;color:var(--accent);font-size:15px}
+.modebox-note{font-size:12px;color:var(--muted);margin:0}
+.source-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.source-option{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:9px;font-size:13px;font-weight:normal;margin:0}
+.source-option input{width:17px;height:17px;min-height:0;accent-color:var(--accent);margin:0;flex:none}
+.source-links{display:flex;flex-wrap:wrap;gap:7px}
+.source-links a{font-size:12px;color:var(--accent);border:1px solid #9fc8bd;background:var(--paper);padding:6px 9px;border-radius:20px;text-decoration:none}
+.source-links a:hover{text-decoration:underline;background:var(--soft)}
+.modebox .two{gap:10px}
+@media(prefers-color-scheme:dark){.modebox{background:#20363a;border-color:#59716f}.source-option,.source-links a{background:#1b3034;border-color:#59716f}}
+
+</style></head>
+<body>
+<header><div class="brand"><div class="symbol" aria-hidden="true">✝</div><div><b>خدمة ابتدائي بنين</b><div class="eyebrow">الكنيسة المرقسية بالإسكندرية</div></div></div><h1>مساعد الخادم <span style="color:#e9be71">الذكي</span></h1><p>حضّر درسًا يناسب ولادك، واكتشف أفكارًا جديدة للخدمة. املأ الاختيارات وخلّي الذكاء الاصطناعي يساعدك في التحضير.</p><div class="steps"><span>١. اختار موضوعك</span><span>٢. انسخ الطلب</span><span>٣. ابعته للـ AI</span></div></header>
+<main><div class="layout"><section class="panel" aria-labelledby="formhead"><div class="head"><span class="num">١</span><h2 id="formhead">حضّر طلبك</h2></div><p class="sub">الاختيارات بتغيّر الـ Prompt تلقائيًا. ابدأ بمثال أو اكتب درسك.</p>
+<form id="builder" class="fields" autocomplete="off">
+<div class="field"><label for="topic">موضوع الدرس <span style="color:var(--accent)">*</span></label><input id="topic" maxlength="180" placeholder="مثال: الابن الضال"><p class="hint">أو جرّب موضوعًا جاهزًا:</p><div class="chips" style="margin-top:6px"><button class="chip" type="button" data-example="prodigal">الابن الضال</button><button class="chip" type="button" data-example="jonah">يونان النبي</button><button class="chip" type="button" data-example="samaritan">السامري الصالح</button><button class="chip" type="button" data-example="prayer">الصلاة</button></div></div>
+<div class="field"><label for="age">المرحلة العمرية</label><select id="age"><option>أولى ابتدائي</option><option>ثانية ابتدائي</option><option>ثالثة ابتدائي</option><option selected>رابعة ابتدائي</option><option>خامسة ابتدائي</option><option>سادسة ابتدائي</option><option>ابتدائي بأعمار مختلطة</option><option>اجتماع خدام</option></select></div>
+<div class="two"><div class="field"><label for="duration">مدة الدرس (دقيقة)</label><input id="duration" type="number" inputmode="numeric" min="1" max="180" value="25"></div><div class="field"><label for="count">عدد الأطفال / الحضور</label><input id="count" type="number" inputmode="numeric" min="1" max="500" value="20"></div></div>
+<div class="field"><label for="goal">الهدف الروحي <span class="optional">(اختياري)</span></label><textarea id="goal" rows="2" maxlength="500" placeholder="مثال: ربنا بيحبنا ويفرح برجوعنا إليه بالتوبة"></textarea><p class="hint">لو مش محدده، المساعد هيقترح هدفًا تراجعه قبل التحضير.</p></div>
+<div class="field"><div class="fieldtitle" id="tasklabel">عايز الـ AI يساعدك في إيه؟</div><div class="taskgrid" role="radiogroup" aria-labelledby="tasklabel">
+<label class="choice"><input type="radio" name="task" value="lesson" checked><span class="ico">📖</span><span>تحضير درس كامل</span></label>
+<label class="choice"><input type="radio" name="task" value="sourceLesson"><span class="ico">🔎</span><span>ابحث عن مصدر وابنِ درس</span></label>
+<label class="choice"><input type="radio" name="task" value="imagePrompt"><span class="ico">🖼️</span><span>حوّل وصفي لـ Image Prompt</span></label>
+<label class="choice"><input type="radio" name="task" value="intro"><span class="ico">💡</span><span>افتتاحية مشوقة</span></label>
+<label class="choice"><input type="radio" name="task" value="game"><span class="ico">🎲</span><span>لعبة أو نشاط</span></label>
+<label class="choice"><input type="radio" name="task" value="story"><span class="ico">🎭</span><span>قصة أو مسرحية</span></label>
+<label class="choice"><input type="radio" name="task" value="visual"><span class="ico">🎨</span><span>صور ووسائل إيضاح</span></label>
+<label class="choice"><input type="radio" name="task" value="quiz"><span class="ico">🏆</span><span>مسابقة وأسئلة</span></label>
+<label class="choice"><input type="radio" name="task" value="print"><span class="ico">📝</span><span>ورق أنشطة للطباعة</span></label>
+<label class="choice"><input type="radio" name="task" value="review"><span class="ico">🔍</span><span>مراجعة تحضير موجود</span></label>
+<label class="choice"><input type="radio" name="task" value="html"><span class="ico">📱</span><span>لعبة HTML تفاعلية</span></label>
+<label class="choice"><input type="radio" name="task" value="slides"><span class="ico">📽️</span><span>عرض تقديمي</span></label>
+</div>
+<div id="imageFields" class="modebox" hidden>
+  <div class="modebox-title">🖼️ Image Prompt Builder — اوصف الصورة بطريقتك</div>
+  <p class="modebox-note">اكتب بالمصري زي ما بتحكي لحد الصورة اللي في دماغك. المساعد هيحوّل الوصف إلى Prompt جاهز لمولد الصور.</p>
+  <div class="field"><label for="imageDescription">وصف الصورة اللي عايزها <span style="color:#a22b2b">*</span></label><textarea id="imageDescription" maxlength="1800" placeholder="مثال: عايز صورة لأب بيحضن ابنه الراجع بعد غياب، في بيت بسيط، والاتنين باين عليهم الفرح والقبول، بأسلوب قصص الأطفال..."></textarea></div>
+  <div class="two">
+    <div class="field"><label for="imagePurpose">هتستخدم الصورة في إيه؟</label><select id="imagePurpose"><option value="مشهد توضيحي داخل درس">مشهد داخل الدرس</option><option value="غلاف أو بوستر">غلاف أو بوستر</option><option value="شريحة عرض PowerPoint">شريحة عرض</option><option value="كارت تعليمي">كارت تعليمي</option><option value="ورقة تلوين للأطفال">ورقة تلوين</option><option value="مجموعة صور متتابعة لشرح القصة">صور متتابعة للقصة</option></select></div>
+    <div class="field"><label for="imageStyle">الستايل الفني</label><select id="imageStyle"><option value="رسم قصصي مائي دافئ مناسب للأطفال">رسم قصصي مائي</option><option value="2D children's book illustration">رسوم 2D للأطفال</option><option value="3D cartoon illustration">كرتون 3D</option><option value="clean flat vector illustration">Flat Vector</option><option value="soft clay 3D illustration">Clay 3D</option><option value="cinematic realistic illustration">واقعي سينمائي</option><option value="hand-drawn colored pencil illustration">ألوان خشب مرسومة باليد</option></select></div>
+  </div>
+  <div class="field"><label for="imageRatio">مقاس الصورة</label><select id="imageRatio"><option value="16:9 landscape">16:9 — شريحة عرض</option><option value="1:1 square">1:1 — مربع</option><option value="4:5 portrait">4:5 — بوست رأسي</option><option value="9:16 vertical">9:16 — ستوري</option><option value="A4 portrait">A4 — ورقة للطباعة</option></select></div>
+  <p class="modebox-note">الأداة هنا بتجهّز Prompt فقط؛ توليد الصورة بيتم بعد ما تبعته لمولد الصور. الأفضل ما تطلبش كتابة عربية جوه الصورة، وضيف النص بعد كده في PowerPoint أو Canva.</p>
+</div>
+<div id="sourceModePanel" class="modebox" hidden>
+  <div class="modebox-title">🔎 Source Finder & Lesson Builder — البحث قبل التأليف</div>
+  <p class="modebox-note">اختار المصادر اللي عايز ChatGPT يفتحها ويدوّر فيها فعلًا. لو ملقاش تحضير جاهز، هيبني مسودة درس من النص الكتابي والمراجع اللي قدر يتحقق منها، مش من معلومات متخيلة.</p>
+  <div class="source-options">
+    <label class="source-option"><input type="checkbox" id="sourceStTakla" checked> St-Takla — الأنبا تكلا</label>
+    <label class="source-option"><input type="checkbox" id="sourceOrSoZoX" checked> OrSoZoX — أرثوذكس</label>
+  </div>
+  <div class="source-links">
+    <a href="https://st-takla.org/P-1_.html" target="_blank" rel="noopener noreferrer">St-Takla: الفهرس العام ↗</a>
+    <a href="https://st-takla.org/Services/curriculum/primary/index.html" target="_blank" rel="noopener noreferrer">مناهج ابتدائي ↗</a>
+    <a href="https://orsozox.com/" target="_blank" rel="noopener noreferrer">OrSoZoX: الرئيسية ↗</a>
+    <a href="https://orsozox.com/bible/" target="_blank" rel="noopener noreferrer">الكتاب المقدس ↗</a>
+    <a href="https://orsozox.com/index_commentary/" target="_blank" rel="noopener noreferrer">فهرس التفاسير ↗</a>
+  </div>
+  <p class="modebox-note">لو عندك ملف أو نص من منهج كنيستك، افتح «تخصيص أكتر» وألصقه في خانة المصدر؛ خليه الأولوية على أي مادة عامة.</p>
+  <p class="modebox-note"><strong>تنبيه:</strong> وجود مادة على موقع لا يعني تلقائيًا أنها منهج كنيستك الحالي. راجع السنة والمنهج المحلي وأي نقطة عقيدية غير محسومة مع أمين الخدمة أو أب اعترافك.</p>
+</div>
+</div>
+<div class="field"><div class="fieldtitle" id="methodslabel">طريقة التقديم <span class="optional">(ممكن تختار أكتر من واحدة)</span></div><div class="methods" role="group" aria-labelledby="methodslabel"><label class="method"><input type="checkbox" name="method" value="قصة ونشاط تفاعلي" checked>قصة ونشاط</label><label class="method"><input type="checkbox" name="method" value="ألعاب حركية ومسابقات">ألعاب حركية</label><label class="method"><input type="checkbox" name="method" value="مسرحية وتمثيل أدوار">تمثيل أدوار</label><label class="method"><input type="checkbox" name="method" value="وسائل إيضاح وتجارب بسيطة">وسائل إيضاح</label><label class="method"><input type="checkbox" name="method" value="حوار وأسئلة وتفكير">حوار وأسئلة</label></div></div>
+<details id="extra"><summary>تخصيص أكتر: المصادر والإمكانيات وطبيعة الفصل</summary><div class="fields"><div class="field"><label for="source">المصدر الكنسي المعتمد <span class="optional">(اختياري)</span></label><textarea id="source" maxlength="3500" placeholder="اكتب المرجع أو انسخ جزءًا من التحضير هنا. لو عندك PDF، ارفعه في ChatGPT بعد فتحه. لو سبتها فاضية، هيطلب الـ Prompt البحث في المصادر الكنسية المحددة."></textarea></div><div class="field"><label for="tools">الإمكانيات الموجودة</label><select id="tools"><option value="إمكانيات بسيطة ومتاحة داخل الفصل">إمكانيات بسيطة داخل الفصل</option><option value="بدون أي أدوات أو ميزانية">بدون أدوات أو ميزانية</option><option value="ورق وأقلام وسبورة فقط">ورق وأقلام وسبورة فقط</option><option value="شاشة عرض أو بروجيكتور">شاشة أو بروجيكتور</option><option value="أدوات أشغال يدوية بسيطة">أدوات أشغال يدوية</option></select></div><div class="field"><label for="classroom">طبيعة الفصل أو احتياجاته</label><select id="classroom"><option value="راعِ اختلاف مستويات الانتباه والفهم">فصل عادي / مستويات مختلفة</option><option value="الأطفال كثيرو الحركة؛ استخدم فقرات قصيرة ومشاركة آمنة">أطفال كثيرو الحركة</option><option value="الأطفال خجولون؛ أتح فرص المشاركة دون إجبار">أطفال خجولون</option><option value="الفصل ضيق؛ تجنب الجري والحركة الخطرة">فصل صغير أو ضيق</option><option value="راعِ اختلاف الأعمار والقدرات وقدم بدائل مشاركة">أعمار وقدرات متنوعة</option></select></div><div class="field"><label for="more">أي طلبات إضافية</label><textarea id="more" maxlength="700" placeholder="مثال: خلي كل طفل يشارك، النشاط 5 دقائق، ممنوع الخروج من اللعبة عند الخسارة..."></textarea></div></div></details>
+<div class="actions"><button type="button" id="jump" class="btn primary mobilejump">شوف الـ Prompt الجاهز ↓</button><button type="reset" class="btn ghost">ابدأ من جديد</button></div></form></section>
+<section class="panel preview" id="preview" aria-labelledby="previewhead"><div class="head"><span class="num">٢</span><h2 id="previewhead">الـ Prompt الجاهز</h2></div><p class="sub">ده النص اللي هتبعته للذكاء الاصطناعي. تقدر تنسخه وتلصقه في ChatGPT أو أي مساعد تاني.</p><div class="smallbar"><p class="hint" id="taskname">تحضير درس كامل</p><span class="hint" id="counter"></span></div><label for="output" class="sr">الطلب الجاهز للنسخ</label><textarea id="output" readonly aria-describedby="copyStatus" spellcheck="false"></textarea><div class="actions" style="margin-top:11px"><button id="copy" type="button" class="btn primary">📋 انسخ الـ Prompt</button><a id="openai" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" class="btn secondary">افتح ChatGPT ↗</a></div><div id="copyStatus" class="status" role="status" aria-live="polite"></div><p class="hint" id="nextStepHint">بعد النسخ: افتح ChatGPT، الصق الطلب، وارفع ملف المنهج لو موجود، وبعدها ابعت الرسالة.</p><div class="note"><b>✝ الخادم هو اللي بيراجع ويخدم</b> راجع الآيات والمراجع والعقيدة والطقس مع المصادر الكنسية المعتمدة. متكتبش أسماء الأطفال أو صورهم أو بياناتهم الشخصية في أي أداة AI.</div></section></div>
+<section class="panel tips" aria-labelledby="tiphead"><div class="head"><span class="num">٣</span><h2 id="tiphead">تريكات بعد أول إجابة</h2></div><p class="sub">بعد ما الـ AI يرد عليك، انسخ أي طلب من دول وابعته في نفس المحادثة.</p><div class="tipsgrid" id="tips"></div><div id="tipStatus" role="status" aria-live="polite" class="status"></div></section>
+<footer class="footer"><strong>خلي الـ AI يساعدك في التحضير، لكن خلي قلبك هو اللي بيخدم. ❤️</strong><br>ورشة AI في الخدمة • خدمة ابتدائي بنين • الكنيسة المرقسية بالإسكندرية<br>مولّد Prompts محلي — لا يرسل بياناتك. البحث الفعلي وتوليد الصور يتمان داخل أداة الـ AI بعد إرسال الطلب.</footer></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), form=$('builder');
+const tasks={lesson:['تحضير درس كامل','اعمل خطة درس متكاملة بتقسيم الوقت، فيها افتتاحية مشوقة، شرح للقصة أو المفهوم من المصدر، نشاط مرتبط بالهدف، أسئلة فهم وتطبيق، آية من المصدر إن وجدت، وتطبيق عملي خلال الأسبوع وخاتمة.'],intro:['افتتاحية مشوقة','اقترح 5 افتتاحيات مختلفة مدتها 2–3 دقائق لكل واحدة (لغز، سؤال، شيء غامض، موقف أو تجربة آمنة). اذكر الأدوات وخطوات التنفيذ وكيف أوصل كل افتتاحية بالهدف الروحي. رشح أفضل اختيار للفصل وفسر السبب.'],game:['لعبة أو نشاط','اقترح 3 ألعاب أو أنشطة آمنة وقابلة للتنفيذ. لكل نشاط اذكر الأدوات والوقت وخطوات التنفيذ وكيف يشارك الجميع وأسئلة المناقشة بعد النشاط وعلاقته بالهدف الروحي. تجنب الإقصاء أو الإحراج.'],story:['قصة أو مسرحية','اقترح أسلوب حكي مشوق ثم اسكتشًا تمثيليًا قصيرًا من حياة الأطفال اليومية يوضح الهدف. اكتب الأدوار والحوار ومواضع التوقف للأسئلة. ميز القصة التخيّلية عن الأحداث الكتابية؛ لا تنسب حوارًا مختلقًا لشخصيات الكتاب المقدس أو القديسين.'],visual:['صور ووسائل إيضاح','اقترح 4 وسائل إيضاح محسوسة آمنة ومناسبة للسن، وحدد حدود أي تشبيه حتى لا يسبب فهمًا عقيديًا خاطئًا. اكتب أيضًا 3 prompts جاهزة لمولد الصور: مشاهد قصصية أو كارت أو ورقة تلوين مناسبة للدرس، بدون كتابة عربية داخل الصورة أو ادعاء أنها أيقونات كنسية معتمدة.'],quiz:['مسابقة وأسئلة','صمم مسابقة من 10 أسئلة متدرجة: أسئلة تذكر وفهم ومواقف من الحياة. استخدم اختيارات وصح أو خطأ، وقدم الإجابات وتفسيرها في جزء منفصل للخادم. لا تجعل حفظ الأحداث أهم من الهدف الروحي.'],print:['ورق أنشطة للطباعة','صمم محتوى ورقة أنشطة A4 بالعربي مناسبة للسن، فيها ترتيب أو توصيل أو أكمل أو موقف تطبيقي بحسب الدرس، مع تعليمات بسيطة ونموذج إجابة منفصل. اقترح تنسيقًا واضحًا للطباعة بالأبيض والأسود.'],review:['مراجعة تحضير موجود','اطلب مني إرفاق التحضير إن لم أرسله، ثم راجعه من ناحية الوضوح، والسن، والوقت، والمشاركة، والهدف الروحي، والمعلومات التي تحتاج تحققًا. اقترح تحسينات محددة مع عدم ادعاء اعتماد التحضير عقيديًا.'],html:['لعبة HTML تفاعلية','أنشئ ملف HTML واحدًا مستقلًا بالعربية واتجاه RTL للعبة تعليمية مناسبة للسن، يشتغل على الموبايل والمتصفح دون مكتبات خارجية أو إنترنت بعد حفظه. أضف تعليمات بسيطة ونقاطًا وتغذية راجعة وزر إعادة، ولا تجمع أي بيانات. اذكر أسئلة اللعبة وإجاباتها لمراجعتها قبل عرضها.'],slides:['عرض تقديمي','اقترح عرضًا تقديميًا من 6–8 شرائح، لكل شريحة عنوان مختصر ومحتوى بسيط وفكرة صورة وملاحظات للخادم. أضف أسئلة تفاعلية وملخصًا للتطبيق الروحي، وراعِ أن تكون الشرائح قليلة النصوص.'],sourceLesson:['البحث عن مصدر وبناء درس','ابحث أولًا في المصادر الكنسية المحددة في الجزء الخاص بالبحث. ابدأ بالنص الكتابي المرتبط بالموضوع، ثم ابحث عن منهج أو تحضير مناسب وتفسير أرثوذكسي يمكن الوصول إليه فعلًا. لو لم تجد تحضيرًا جاهزًا، أنشئ مسودة درس جديدة اعتمادًا على النص الكتابي والمراجع التي تحققت منها فقط، مع توثيق كل مصدر. افصل بين النص الكتابي والتفسير والاقتراحات التربوية، ولا تخترع أي آية أو قول أبائي أو حدث أو مرجع.'],imagePrompt:['تحويل الوصف إلى Image Prompt','حوّل وصفي للصورة إلى Prompt احترافي لتوليد الصور، من غير ما تولّد الصورة بنفسك.']};
+const examples={prodigal:['الابن الضال','ربنا بيحبنا ويفرح برجوعنا إليه بالتوبة.','لوقا 15: 11–32'],jonah:['يونان النبي','نتعلم نطيع ربنا ونرجع إليه لما نغلط.','سفر يونان'],samaritan:['السامري الصالح','نحب الآخرين ونساعد المحتاج بالفعل.','لوقا 10: 25–37'],prayer:['الصلاة','نتعلم نكلم ربنا بمحبة وثقة.','']};
+const tips=[['خليه يسألك الأول','قبل ما تبدأ، اسألني الأسئلة المهمة اللي محتاج تعرفها عن الدرس والفصل، سؤال واحد كل مرة.','استخدمه لو مش عارف تبدأ منين.'],['أفكار أكثر إبداعًا','الأفكار دي تقليدية. اقترح 5 أفكار مختلفة وغير متوقعة، بسيطة وآمنة وتناسب إمكانيات الفصل، واربط كل فكرة بالهدف الروحي.','متكتفيش بأول إجابة.'],['راجع المصادر','راجع إجابتك السابقة. حدد أي آية أو قول آباء أو معلومة تاريخية أو عقيدية تحتاج تحققًا، وميز ما ورد في مصادري عن اقتراحاتك. لا تخترع مراجع.','راجع بنفسك مع المصدر المعتمد.'],['تدرب قبل الدرس','مثّل طفلًا في نفس المرحلة العمرية واسألني سؤالًا صعبًا عن الدرس في كل مرة. بعد إجابتي، اقترح تبسيطًا أو تحسينًا تربويًا، وحدد ما يحتاج مراجعة كنسية.','اتدرب على أسئلة الأطفال.'],['خطة بديلة','اقترح خطة بديلة لنفس الهدف لو الوقت بقى 10 دقائق أو لو مفيش أدوات أو شاشة، مع مشاركة كل الأطفال بطريقة آمنة.','جهّز نفسك للمفاجآت.'],['بسّط الشرح','أعد شرح الدرس بالمصري بجمل أقصر وأمثلة من البيت والمدرسة، بدون تغيير المعنى الروحي أو إضافة تفاصيل غير موجودة في المصدر.','نفس المعنى بلغة أقرب للطفل.'],['طوّر الصورة','اعمل 3 نسخ مختلفة من نفس الـ Image Prompt: لقطة واسعة، لقطة قريبة، وتكوين مناسب لشريحة عرض. حافظ على نفس الشخصيات والحدث، ومن غير كتابة داخل الصورة.','لو أول صورة مش مناسبة، اطلب بدائل محددة.'],['دقّق المصدر','اعرض روابط الصفحات التي فتحتها فعلًا، وحدد لكل معلومة هل هي نص كتابي أم تفسير أم اقتراح تربوي. احذف أي معلومة لا تستطيع توثيقها، وقل بوضوح لو لم تستطع الوصول لمصدر.','ما تكتفيش بذكر اسم الموقع فقط.']];
+function val(id){return $(id).value.trim()}
+function num(id,fallback,max){const n=Number(val(id));return Number.isInteger(n)&&n>=1&&n<=max?n:fallback}
+function selectedSources(){
+  const out=[];
+  if($('sourceStTakla').checked){
+    out.push(
+      'St-Takla – الفهرس العام: https://st-takla.org/P-1_.html',
+      'St-Takla – مناهج التربية الكنسية: https://st-takla.org/Coptic-Service-Corner/Sunday-School-Syllabus/Manhag-Al-Khedma-00-index.html',
+      'St-Takla – منهج المرحلة الابتدائية: https://st-takla.org/Services/curriculum/primary/index.html'
+    );
+  }
+  if($('sourceOrSoZoX').checked){
+    out.push(
+      'OrSoZoX – المكتبة الرئيسية: https://orsozox.com/',
+      'OrSoZoX – الكتاب المقدس: https://orsozox.com/bible/',
+      'OrSoZoX – فهرس التفاسير: https://orsozox.com/index_commentary/',
+      'OrSoZoX – تفسير الكتاب المقدس: https://orsozox.com/bible-commentary/'
+    );
+  }
+  return out;
+}
+function sourceResearchInstructions(buildLesson=true){
+  const links=selectedSources();
+  return [
+    val('source')?'استخدم النص/المصدر الذي أرفقته كمرجع أساسي، ثم تحقّق وابحث عن مصادر مساعدة وافتح الصفحات المناسبة فعلًا:':'لم أرفق نص تحضير جاهز. قبل التأليف، استخدم البحث على الويب وافتح الصفحات المناسبة من المصادر التالية فعلًا:',
+    ...(links.length?links.map(x=>'• '+x):['• لم يتم اختيار مصدر من القائمة؛ اعتمد فقط على أي مصدر أرفقته واطلب مني مصدرًا إضافيًا عند الحاجة.']),
+    'ابحث باسم موضوع الدرس وبالمرجع الكتابي المحتمل. لا تكتفِ بالصفحة الرئيسية أو بنتيجة بحث مختصرة؛ افتح الصفحة التي ستستند إليها. إذا أرفقتُ مصدرًا، أعطه الأولوية واستخدم المواقع الأخرى للتحقق أو الاستكمال فقط.',
+    'لو أرفقتُ منهج كنيستي أو تحضيرًا معتمدًا، اجعله المرجع التربوي الأول. بعده ابدأ بالنص الكتابي نفسه وحدد السفر والإصحاح والأعداد، ثم استخدم التفاسير كمراجع مساعدة للفهم، لا كبديل عن النص الكتابي.',
+    buildLesson
+      ?'لو لم تجد درسًا جاهزًا أو تحضيرًا مناسبًا، اكتب مسودة درس جديدة اعتمادًا على النص الكتابي والمراجع التي فتحتها وتحققت منها فعلًا. لا تدّعِ أن المسودة منقولة من مصدر؛ وضّح أنها صياغة تعليمية جديدة مبنية على المصادر المذكورة.'
+      :'لو لم تجد تحضيرًا جاهزًا، لا تخترع تفاصيل عن القصة أو التعليم. نفّذ المطلوب المحدد في المهمة اعتمادًا على النص الكتابي والمراجع التي تحققت منها فقط، وميّز الاقتراحات التربوية التي أضفتها.',
+    'اعرض في نهاية التحضير قائمة مصادر فيها عنوان الصفحة، اسم الكاتب/الجهة إن كان ظاهرًا، الرابط المباشر، والنقطة التي يدعمها كل مصدر. لا تخترع روابط أو أسماء مؤلفين أو اقتباسات.',
+    'افصل بوضوح بين: (1) النص الكتابي ومرجعه، (2) شرح/تفسير من المصدر مع نسبته، (3) أفكار وأنشطة تربوية من اقتراحك.',
+    'إذا لم تستطع فتح موقع أو صفحة، قل ذلك صراحة ولا تنسب إليها أي معلومة. وإذا لم تجد مصدرًا يدعم معلومة عقيدية أو قولًا لأحد الآباء، احذفها أو اكتب «تحتاج مراجعة كنسية» بدل تخمينها.',
+    'اعتبر المصادر المحددة مراجع للبحث وليست بديلًا تلقائيًا عن منهج الكنيسة المحلي أو مراجعة أمين الخدمة/أب كاهن. بعض صفحات المناهج قد تكون قديمة؛ اذكر سنة المنهج إن كانت ظاهرة.'
+  ].join('\n');
+}
+function imagePromptText(){
+  const description=val('imageDescription');
+  const topic=val('topic');
+  return [
+    'اشتغل كخبير Image Prompt Engineer متخصص في تصميم صور تعليمية مناسبة لاجتماعات مدارس الأحد.',
+    `وصف الصورة بالمصري:\n${description}`,
+    topic?`موضوع الدرس أو السياق: ${topic}`:'',
+    `الغرض من الصورة: ${val('imagePurpose')}.`,
+    `الستايل الفني المطلوب: ${val('imageStyle')}.`,
+    `المقاس/نسبة الأبعاد: ${val('imageRatio')}.`,
+    'حوّل الوصف إلى Prompt نهائي باللغة الإنجليزية مناسب لمولد صور مثل ChatGPT Images، لكن لا تولّد الصورة بنفسك في هذه الخطوة.',
+    'قبل كتابة الـ Prompt، لو هناك تفصيلة أساسية فعلًا تمنع تنفيذ الصورة، اسألني سؤالًا واحدًا في كل مرة، بحد أقصى 3 أسئلة. لا تسأل عن تفاصيل يمكن اختيارها إبداعيًا من عندك.',
+    'أخرج النتيجة بهذا الترتيب: (1) تلخيص عربي قصير للصورة التي فهمتها، (2) English Image Prompt مفصل يصف الموضوع والشخصيات والمكان والحركة وتعبيرات الوجه والتكوين وزاوية الكاميرا والإضاءة والألوان والخلفية والستايل، (3) Negative Prompt للعناصر غير المرغوبة، (4) المقاس المقترح.',
+    'حافظ على تفاصيل الوصف ولا تضف أحداثًا كتابية أو رموزًا عقيدية غير مذكورة. لو المشهد كتابي، التزم بالنص الكتابي المحدد ولا تخترع تفاصيل تاريخية. ولو المطلوب أيقونة أو تصوير قديس/شخصية كنسية أو طقس، اطلب مرجعًا كنسيًا بصريًا عند الحاجة ولا تدّعِ أن التصميم الناتج أيقونة معتمدة.',
+    'لا تضع كلمات أو آيات أو كتابة عربية داخل الصورة؛ اترك مساحة مناسبة للنص إذا كان الغرض بوستر أو شريحة، وسأضيف الكتابة لاحقًا في PowerPoint أو Canva.',
+    'تجنب التشوهات، الأطراف أو الأصابع الزائدة، العلامات المائية، الشعارات غير المطلوبة، والنصوص العشوائية.'
+  ].filter(Boolean).join('\n\n');
+}
+function updateModeUI(){
+  const key=form.querySelector('input[name="task"]:checked').value;
+  $('imageFields').hidden=key!=='imagePrompt';
+  $('sourceModePanel').hidden=key!=='sourceLesson';
+  $('imageDescription').required=key==='imagePrompt';
+  $('topic').required=key!=='imagePrompt';
+  $('nextStepHint').textContent=key==='imagePrompt'
+    ?'بعد النسخ: افتح ChatGPT، الصق الطلب، جاوب عن أي سؤال توضيحي، وبعدها اطلب منه توليد الصورة.'
+    :key==='sourceLesson'
+    ?'بعد النسخ: افتح ChatGPT مع البحث على الويب، الصق الطلب، وتأكد إنه فتح المصادر وعرض روابطها قبل ما تعتمد التحضير.'
+    :'بعد النسخ: افتح ChatGPT، الصق الطلب، وارفع ملف المنهج لو موجود، وبعدها ابعت الرسالة.';
+}
+function generate(){
+  const key=form.querySelector('input[name="task"]:checked').value;
+  const topic=val('topic')||'[اكتب موضوع الدرس هنا]';
+  const goal=val('goal'),source=val('source'),more=val('more');
+  const methods=[...form.querySelectorAll('input[name="method"]:checked')].map(x=>x.value);
+  if(key==='imagePrompt'){
+    $('output').value=imagePromptText();
+    $('counter').textContent=`${$('output').value.length.toLocaleString('ar-EG')} حرف`;
+    $('taskname').textContent='Image Prompt Builder';
+    $('copyStatus').textContent='';
+    $('copyStatus').classList.remove('error');
+    return;
+  }
+  let lines=[
+    'ساعدني في التحضير كخادم في خدمة ابتدائي بنين بالكنيسة القبطية الأرثوذكسية.',
+    `موضوع الدرس: ${topic}.`,
+    `المرحلة: ${val('age')} | عدد الحضور: ${num('count',20,500)} | الوقت المتاح: ${num('duration',25,180)} دقيقة.`,
+    goal?`الهدف الروحي: ${goal}`:'اقترح هدفًا روحيًا واحدًا واضحًا من النص الكتابي والمصادر التي ستتحقق منها، واعرضه عليّ للمراجعة.',
+    `الإمكانيات: ${val('tools')}. ${val('classroom')}.`,
+    methods.length?`طرق التقديم المفضلة: ${methods.join('، ')}.`:'اختر طريقة تقديم مناسبة للسن والهدف.',
+    '',
+    `المطلوب: ${tasks[key][1]}`,
+    more?`طلبات إضافية: ${more}`:'',
+    '',
+    source?`المصدر أو النص الذي أقدمه لك، وله الأولوية في التحضير:\n${source}`:'',
+    (key==='sourceLesson'||!source)?sourceResearchInstructions(key==='lesson'||key==='sourceLesson'):'قارن أي شرح أو اقتراح بالمصدر المرفق، ولا تضف إليه تفاصيل على أنها واردة فيه.',
+    '',
+    'استخدم لهجة مصرية بسيطة ومناسبة للسن. التزم بالكتاب المقدس والفهم القبطي الأرثوذكسي. لا تخترع آيات أو أقوال آباء أو معجزات أو مراجع، وميّز المعلومات المستندة إلى المصدر من الأفكار التعليمية المقترحة. حدد أي معلومة تحتاج مراجعة كنسية. اجعل المحتوى آمنًا ومحترمًا ومرتبطًا بالهدف الروحي.'
+  ];
+  if(key==='sourceLesson'){
+    lines.push(
+      '',
+      'مطلوب إضافي لهذا الوضع: لا تبدأ في كتابة الدرس قبل عرض نتائج البحث والمصادر التي فتحتها. لو لم تجد تحضيرًا جاهزًا، اكتب الدرس بنفسك كمسودة تعليمية جديدة مبنية على النص الكتابي والمصادر التي تحققت منها، واذكر بوضوح ما هو مستند للمصدر وما هو اقتراح تربوي. لا تملأ أي فجوة بمعلومة من الذاكرة دون توثيق.'
+    );
+  }
+  $('output').value=lines.filter((x,i,a)=>x!==''||a[i-1]!=='').join('\n').trim();
+  $('counter').textContent=`${$('output').value.length.toLocaleString('ar-EG')} حرف`;
+  $('taskname').textContent=tasks[key][0];
+  $('copyStatus').textContent='';
+  $('copyStatus').classList.remove('error');
+}
+form.addEventListener('input',generate);form.addEventListener('change',()=>{updateModeUI();generate()});form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>{setTimeout(()=>{updateModeUI();generate();$('topic').focus()},0)});
+document.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>{const e=examples[b.dataset.example];$('topic').value=e[0];$('goal').value=e[1];$('source').value=e[2];generate()}));
+function valid(){const key=form.querySelector('input[name="task"]:checked').value;if(key==='imagePrompt'&&!val('imageDescription')){$('copyStatus').textContent='اكتب وصف الصورة بالمصري الأول، حتى لو في سطرين.';$('copyStatus').classList.add('error');$('imageDescription').focus();return false}if(key!=='imagePrompt'&&!val('topic')){$('copyStatus').textContent='اكتب موضوع الدرس أو اختار مثال الأول.';$('copyStatus').classList.add('error');$('topic').focus();return false}if(key==='sourceLesson'&&!$('sourceStTakla').checked&&!$('sourceOrSoZoX').checked&&!val('source')){$('copyStatus').textContent='اختار مصدرًا واحدًا على الأقل، أو أضف نص المصدر في «تخصيص أكتر».';$('copyStatus').classList.add('error');$('sourceStTakla').focus();return false}if(!form.reportValidity())return false;return true}
+async function copyText(s,field){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(s);return true}}catch(e){}let el=field||document.createElement('textarea');if(!field){el.value=s;el.style.position='fixed';el.style.top='0';el.style.opacity='0';document.body.appendChild(el)}el.focus();el.select();el.setSelectionRange(0,el.value.length);let ok=false;try{ok=document.execCommand('copy')}catch(e){}if(!field)el.remove();return ok}
+$('copy').addEventListener('click',async()=>{if(!valid())return;const ok=await copyText($('output').value,$('output'));$('copyStatus').textContent=ok?'اتنسخ! افتح ChatGPT والصق الطلب في محادثة جديدة.':'النسخ التلقائي غير متاح. حدد النص واضغط نسخ من قائمة الموبايل.';$('copyStatus').classList.toggle('error',!ok)});
+$('jump').addEventListener('click',()=>{if(valid())$('preview').scrollIntoView({behavior:'smooth',block:'start'})});
+tips.forEach(([title,prompt,desc])=>{const card=document.createElement('div');card.className='tip';const h=document.createElement('h3');h.textContent=title;const p=document.createElement('p');p.textContent=desc;const b=document.createElement('button');b.type='button';b.className='btn secondary';b.textContent='نسخ التريكة';b.addEventListener('click',async()=>{const ok=await copyText(prompt);$('tipStatus').textContent=ok?'اتنسخت التريكة: '+title:'النسخ غير متاح. النص: '+prompt});card.append(h,p,b);$('tips').append(card)});
+updateModeUI();
+generate();
+</script></body></html>
